@@ -1,0 +1,155 @@
+.cart-page{
+    max-width:1000px;
+    margin:40px auto;
+    padding:20px;
+}
+
+.cart-page h1{
+    margin-bottom:30px;
+}
+
+.cart-item{
+    display:flex;
+    gap:20px;
+    background:white;
+    margin-bottom:20px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.cart-item img{
+    width:150px;
+    height:150px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.cart-details{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.cart-details h2{
+    margin-bottom:10px;
+}
+
+.cart-details p{
+    margin:5px 0;
+    font-size:18px;
+}
+
+.qty-box{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-top:15px;
+}
+
+.qty-box button{
+    width:35px;
+    height:35px;
+    border:none;
+    border-radius:6px;
+    background:#ff9900;
+    color:white;
+    font-size:22px;
+    cursor:pointer;
+}
+
+.qty-box button:hover{
+    background:#e68a00;
+}
+
+.qty-box span{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.remove-btn{
+    margin-top:20px;
+    width:140px;
+    padding:10px;
+    border:none;
+    background:#dc3545;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.remove-btn:hover{
+    background:#bb2d3b;
+}
+.cart-summary{
+    margin-top:40px;
+    text-align:right;
+}
+
+.cart-summary h2{
+    margin-bottom:20px;
+    color:#131921;
+}
+
+.checkout-btn{
+    padding:15px 35px;
+    background:#FFD814;
+    border:none;
+    border-radius:30px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.checkout-btn:hover{
+    background:#F7CA00;
+}
+
+.cart-container{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+}
+
+.cart-left{
+    flex:3;
+}
+
+.cart-summary{
+    flex:1;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    position:sticky;
+    top:100px;
+}
+
+.summary-row{
+    display:flex;
+    justify-content:space-between;
+    margin:18px 0;
+    font-size:18px;
+}
+
+.total{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.checkout-btn{
+    width:100%;
+    margin-top:25px;
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    background:#ff9900;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.checkout-btn:hover{
+    background:#e68a00;
+}

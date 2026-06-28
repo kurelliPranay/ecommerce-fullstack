@@ -1,0 +1,42 @@
+.add-product-page{
+    max-width:600px;
+    margin:40px auto;
+    padding:20px;
+}
+
+.add-product-page h1{
+    margin-bottom:20px;
+}
+
+.add-product-page form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.add-product-page input,
+.add-product-page textarea{
+    padding:12px;
+    font-size:16px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+.add-product-page textarea{
+    height:120px;
+    resize:none;
+}
+
+.add-product-page button{
+    padding:15px;
+    background:#28a745;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.add-product-page button:hover{
+    background:#218838;
+}
